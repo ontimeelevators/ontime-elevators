@@ -1,0 +1,32 @@
+ONTIME ELEVATORS WEBSITE UPDATE
+
+Upload the CONTENTS of this ZIP into Hostinger public_html (not the ZIP file itself). Keep a separate untouched backup.
+
+Contact UI:
+- Header shows one visible phone number: 6300717055.
+- Footer displays the phone number as readable text with a tel link.
+- Fixed floating WhatsApp and Call actions appear at the bottom-right.
+- WhatsApp destination: https://wa.me/916300717055 (international format, without +).
+
+Tracking:
+- Google Ads base tag: AW-18087888773.
+- GA4 measurement ID: G-K9WE3PW9JG.
+- GA4 phone event: click_to_call.
+- Google Ads conversion action sends one conversion event per tel: link click using the conversion label copied from the supplied website event snippet.
+- GA4 WhatsApp event: whatsapp_click. This is an event only; it is not automatically a Google Ads conversion. Import/configure it in Google Ads separately if desired.
+- Phone tracking measures a click on a tel: link, not a connected or answered call. It does not use a Google forwarding number.
+
+SEO:
+- Existing service URLs retained.
+- New blog hub: /blog/ with title, description, canonical, Open Graph and Blog schema.
+- sitemap.xml updated to include /blog/.
+- No separate FAQ page added; existing FAQ sections remain on service pages.
+
+After upload:
+1. Clear Hostinger/CDN cache if enabled.
+2. Test mobile and desktop header layout, menu, floating buttons, phone dialler and WhatsApp link.
+3. Use Google Tag Assistant to verify one click_to_call and one Google Ads conversion event for a single phone-link click, and whatsapp_click for WhatsApp.
+4. Verify the Google Ads conversion label in the Google Ads action matches the event snippet.
+5. Submit https://liftrepairnearme.in/sitemap.xml in Search Console.
+
+IMPORTANT: The Google Ads conversion action created in the account should be verified against the send_to label before production use. Do not count test clicks from repeated live ads as genuine leads.
