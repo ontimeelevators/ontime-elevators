@@ -1,32 +1,46 @@
-ONTIME ELEVATORS WEBSITE UPDATE
+ONTIME ELEVATORS — UPDATED WEBSITE DEPLOYMENT NOTES
+====================================================
 
-Upload the CONTENTS of this ZIP into Hostinger public_html (not the ZIP file itself). Keep a separate untouched backup.
+SOURCE
+- Updated from the uploaded ontime-elevators-main(1).zip.
+- Existing service-page URLs, design, CSS, logo and supplied service images were retained.
+- Existing blog hub retained and expanded with three full SEO articles.
 
-Contact UI:
-- Header shows one visible phone number: 6300717055.
-- Footer displays the phone number as readable text with a tel link.
-- Fixed floating WhatsApp and Call actions appear at the bottom-right.
-- WhatsApp destination: https://wa.me/916300717055 (international format, without +).
+LATEST TRACKING IDENTIFIERS
+- Google Tag Manager main container: GTM-5B3QSL3W
+- GA4 measurement ID: G-K9WE3PW9JG
+- Google Ads tag ID: AW-18087888773
+- Google Ads website-call conversion label: 4X8iCLWw1LEcEIWP_bBD
+- Business phone / tel links: 6300717055
+- WhatsApp URL: https://wa.me/916300717055
 
-Tracking:
-- Google Ads base tag: AW-18087888773.
-- GA4 measurement ID: G-K9WE3PW9JG.
-- GA4 phone event: click_to_call.
-- Google Ads conversion action sends one conversion event per tel: link click using the conversion label copied from the supplied website event snippet.
-- GA4 WhatsApp event: whatsapp_click. This is an event only; it is not automatically a Google Ads conversion. Import/configure it in Google Ads separately if desired.
-- Phone tracking measures a click on a tel: link, not a connected or answered call. It does not use a Google forwarding number.
+TRACKING BEHAVIOUR
+- GA4 event: click_to_call.
+- Google Ads event: conversion, send_to AW-18087888773/4X8iCLWw1LEcEIWP_bBD.
+- GA4 event: whatsapp_click.
+- GTM custom dataLayer events: ontime_phone_click and ontime_whatsapp_click.
+- A phone-link click is not proof of a connected or answered call.
+- The direct Google tag config is retained for GA4 and Ads; GTM container snippet is also installed.
+  Check Tag Assistant for duplicate tags/events if the GTM container already contains GA4 or Ads tags.
+  If duplicates are present, disable the duplicate implementation in GTM or the direct page tag, not both.
 
-SEO:
-- Existing service URLs retained.
-- New blog hub: /blog/ with title, description, canonical, Open Graph and Blog schema.
-- sitemap.xml updated to include /blog/.
-- No separate FAQ page added; existing FAQ sections remain on service pages.
+SEO / CONTENT
+- Existing service URLs were preserved.
+- Blog hub: /blog/
+- New articles:
+  /blog/apartment-lift-maintenance-checklist/
+  /blog/common-lift-problems-when-to-call-technician/
+  /blog/how-to-choose-lift-amc-hyderabad/
+- Canonical URLs and sitemap entries included.
+- Page titles, descriptions, Open Graph metadata and article structured data included.
 
-After upload:
-1. Clear Hostinger/CDN cache if enabled.
-2. Test mobile and desktop header layout, menu, floating buttons, phone dialler and WhatsApp link.
-3. Use Google Tag Assistant to verify one click_to_call and one Google Ads conversion event for a single phone-link click, and whatsapp_click for WhatsApp.
-4. Verify the Google Ads conversion label in the Google Ads action matches the event snippet.
-5. Submit https://liftrepairnearme.in/sitemap.xml in Search Console.
+DEPLOYMENT
+1. Back up the current Hostinger public_html folder.
+2. Extract the ZIP and upload the CONTENTS of ontime-elevators-main into public_html.
+3. Do not upload the outer folder as a nested directory.
+4. Clear Hostinger/CDN cache.
+5. Test mobile and desktop navigation, service links, blog articles, call links and WhatsApp.
+6. Use Google Tag Assistant to verify one click_to_call and one intended Ads conversion for a phone-link click.
+7. Submit https://liftrepairnearme.in/sitemap.xml in Google Search Console.
 
-IMPORTANT: The Google Ads conversion action created in the account should be verified against the send_to label before production use. Do not count test clicks from repeated live ads as genuine leads.
+No guarantee of search ranking or ad approval is implied. Google Ads conversion configuration should be checked in the Ads account.
