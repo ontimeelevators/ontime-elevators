@@ -111,3 +111,19 @@
 .blog-article section{padding-top:4px}
 .blog-article .button{display:inline-flex;align-items:center;justify-content:center}
 @media (max-width:640px){.blog-article h1{font-size:clamp(2rem,8vw,2.7rem)}.blog-article h2{font-size:1.25rem}}
+
+
+/* Practical comparison tables and technician-written FAQs */
+.comparison-section { margin-block: 2.5rem; }
+.comparison-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.96rem; }
+.comparison-table th, .comparison-table td { border: 1px solid #d7dee8; padding: 0.8rem; text-align: left; vertical-align: top; }
+.comparison-table thead th { background: #eef3f8; color: #102a43; }
+.comparison-table tbody th { background: #f7f9fc; font-weight: 600; }
+.faq-section { margin-block: 2.5rem; }
+.faq-item { padding: 1rem 0; border-bottom: 1px solid #d7dee8; }
+.faq-item h3 { margin: 0 0 0.45rem; }
+.faq-item p { margin: 0; line-height: 1.65; }
+@media (max-width: 640px) {
+  .comparison-table { font-size: 0.86rem; }
+  .comparison-table th, .comparison-table td { padding: 0.55rem; }
+}
